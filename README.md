@@ -1,8 +1,9 @@
-# React + Vite
+# whistletime.com.mx
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Landing de Whistle Time: sitio estático (HTML, CSS y JS sin compilar) servido con GitHub Pages.
 
-Currently, two official plugins are available:
+- `index.html`: la página completa.
+- `img/`: capturas de la app (salen de los goldens de `WhistleTime/Whistle-time`, `apps/field/test/goldens`), logo y vista previa para redes (`og.jpg`).
+- `CNAME`: dominio propio. `robots.txt` y `sitemap.xml` para buscadores. `404.html` para rutas que no existen.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Para cambiar algo, edita `index.html` y fusiona a `main`; GitHub Pages publica solo.
